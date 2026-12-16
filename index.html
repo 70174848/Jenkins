@@ -1,7 +1,4 @@
 <!DOCTYPE html>
-<html>
-  <head><title>My CI/CD Website</title></head>
-  <body><h1><!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -86,5 +83,131 @@
     }
     .pipeline {
       display: flex;
-      flex-wrap:</h1></body>
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+    }
+    .step {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 14px;
+      padding: 22px 18px;
+      width: 170px;
+      text-align: center;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .step:hover { transform: translateY(-5px); border-color: #38bdf8; }
+    .step .icon { font-size: 2.2rem; margin-bottom: 8px; }
+    .step h3 { color: #fff; font-size: 1.05rem; }
+    .step p { color: #94a3b8; font-size: 0.85rem; }
+    .arrow { font-size: 1.6rem; color: #38bdf8; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .card h3 { color: #38bdf8; margin-bottom: 10px; }
+    .card p { color: #94a3b8; }
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #64748b;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 700px) {
+      .hero h1 { font-size: 2.2rem; }
+      nav { display: none; }
+      .arrow { transform: rotate(90deg); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Moiz<span>Digital</span></div>
+    <nav>
+      <a href="#pipeline">Pipeline</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="badge">🚀 Version 3 — Auto-deployed</div>
+    <h1>Welcome to <span>Moiz Digital</span></h1>
+    <p>A fully automated website built and deployed with a CI/CD pipeline on AWS using GitHub, Jenkins, SonarQube and Docker.</p>
+    <a href="#pipeline" class="btn">See How It Works</a>
+  </section>
+
+  <section class="section" id="pipeline">
+    <h2>Our CI/CD Pipeline</h2>
+    <div class="pipeline">
+      <div class="step">
+        <div class="icon">📘</div>
+        <h3>GitHub</h3>
+        <p>The Blueprints</p>
+      </div>
+      <div class="arrow">➜</div>
+      <div class="step">
+        <div class="icon">👔</div>
+        <h3>Jenkins</h3>
+        <p>The Manager</p>
+      </div>
+      <div class="arrow">➜</div>
+      <div class="step">
+        <div class="icon">🔍</div>
+        <h3>SonarQube</h3>
+        <p>The Inspector</p>
+      </div>
+      <div class="arrow">➜</div>
+      <div class="step">
+        <div class="icon">🐳</div>
+        <h3>Docker</h3>
+        <p>The Builder</p>
+      </div>
+      <div class="arrow">➜</div>
+      <div class="step">
+        <div class="icon">🌐</div>
+        <h3>Live Website</h3>
+        <p>Running on Port 80</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <h2>What Moiz Digital Offers</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>⚡ Automated Deployment</h3>
+        <p>Every push to GitHub triggers Jenkins to build and deploy the website automatically.</p>
+      </div>
+      <div class="card">
+        <h3>🛡️ Code Quality</h3>
+        <p>SonarQube scans every change for bugs, code smells and security issues before release.</p>
+      </div>
+      <div class="card">
+        <h3>🐳 Containerized</h3>
+        <p>The website runs inside a lightweight Nginx Docker container for fast, consistent delivery.</p>
+      </div>
+      <div class="card">
+        <h3>☁️ Cloud Hosted</h3>
+        <p>Hosted on AWS EC2 servers in the Mumbai region for speed and reliability.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>© 2026 Moiz Digital · Built with GitHub · Jenkins · SonarQube · Docker · AWS</p>
+  </footer>
+
+</body>
 </html>
